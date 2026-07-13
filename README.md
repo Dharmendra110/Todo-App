@@ -1,16 +1,86 @@
-# React + Vite
+# Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite todo application that demonstrates four different state management approaches in one project:
 
-Currently, two official plugins are available:
+- useState
+- Context API
+- Redux
+- Redux Toolkit (RTK)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Overview
 
-## React Compiler
+This app is a simple learning project for comparing how state can be managed in React applications. Each implementation provides the same basic todo functionality while using a different pattern underneath.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Add todos
+- Mark todos as complete or incomplete
+- Delete todos
+- Switch between different state-management implementations
+- Navigate between views with React Router
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React
+- Vite
+- React Router DOM
+- Redux
+- Redux Toolkit
+- Tailwind CSS
+- ESLint
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── useState/
+│   ├── ContextAPI/
+│   ├── Redux/
+│   └── RTK/
+├── App.jsx
+├── App.css
+├── main.jsx
+└── index.css
+```
+
+## Getting Started
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in the terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## Available Scripts
+
+```bash
+npm run dev
+npm run build
+npm run preview
+npm run lint
+```
+
+## Routes
+
+- `/` → home page with implementation selector
+- `/usestate` → useState version
+- `/context` → Context API version
+- `/redux` → Redux version
+- `/rtk` → Redux Toolkit version
+
+## Learning Goal
+
+This project is useful for understanding how state management evolves from simple local state to more structured global state solutions.
